@@ -1,10 +1,8 @@
-// server ko start karna 
-const { log } = require("node:console")
-const app = require ("./src/app")
+const app = require("./src/app.js")
+const connectBD =require("./src/db/db")
 
 
-
-app.listen(3000,()=>{
-    console.log("server is running on 3000 port");
-    
+app.listen(3000 ,()=>{
+console.log("server is running");
+connectBD()
 })
